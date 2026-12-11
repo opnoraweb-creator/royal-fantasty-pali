@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://opnoraweb-creator.github.io/royal-fantasty-pali/sitemap.xml
+Sitemap: https://the-royal-fantasy-pali.digiprofiles.in/sitemap.xml
