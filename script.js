@@ -3,11 +3,9 @@
    Product Gallery + Lightbox
    ========================================= */
 
-// GitHub repository details
-const GITHUB_OWNER = "YOUR_GITHUB_USERNAME";
-const GITHUB_REPO = "YOUR_REPOSITORY_NAME";
+const GITHUB_OWNER = "opnoraweb-creator";
+const GITHUB_REPO = "royal-fantasy-pali";
 const GITHUB_BRANCH = "main";
-
 // Product images folder
 const PRODUCTS_FOLDER = "assets/products";
 
