@@ -673,3 +673,37 @@ footer p {
     font-size: 31px;
   }
 }
+
+/* HERO IMAGE POSITION FIX */
+
+@media (min-width: 901px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    padding-right: 3%;
+  }
+
+  .hero-content {
+    max-width: 560px;
+  }
+
+  .hero-image {
+    justify-content: flex-end;
+    padding-right: 15px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 500px;
+    height: 440px;
+    object-fit: cover;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 900px) {
+  .hero-image {
+    justify-content: center;
+    padding-right: 0;
+  }
+}
