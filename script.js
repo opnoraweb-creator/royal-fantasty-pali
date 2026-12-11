@@ -4,7 +4,7 @@
    ========================================= */
 
 const GITHUB_OWNER = "opnoraweb-creator";
-const GITHUB_REPO = "royal-fantasy-pali";
+const GITHUB_REPO = "royal-fantasty-pali";
 const GITHUB_BRANCH = "main";
 // Product images folder
 const PRODUCTS_FOLDER = "assets/products";
