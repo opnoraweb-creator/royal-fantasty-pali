@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://opnoraweb-creator.github.io/royal-fantasty-pali/sitemap.xml
